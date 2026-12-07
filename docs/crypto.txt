@@ -1,0 +1,3 @@
+Cryptoverse is a cryptocurrency tracking dashboard.
+Cryptoverse displays live prices for 100 coins.
+The application uses React and Google Gemini API.
